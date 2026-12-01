@@ -45,6 +45,9 @@ booking:
     close-time: "20:00"
     max-duration: 4h
     max-days-ahead: 60
+  auth:
+    keycloak-logout-uri: http://localhost:8180/realms/booking/protocol/openid-connect/logout
+    post-logout-redirect-uri: http://localhost:8080/
 
 springdoc:
   swagger-ui:
