@@ -62,7 +62,7 @@ public class SecurityConfig {
                                 .authorizationRequestResolver(authorizationRequestResolver))
                         .userInfoEndpoint(userInfo -> userInfo
                                 .userAuthoritiesMapper(keycloakRolesMapper()))
-                        .defaultSuccessUrl("/api/me", true))
+                        .defaultSuccessUrl("/", true))
                 .logout(logout -> logout
                         .logoutSuccessHandler(keycloakLogoutSuccessHandler()))
                 .exceptionHandling(ex -> ex
