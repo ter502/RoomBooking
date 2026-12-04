@@ -47,3 +47,56 @@ button {
 .error {
   color: #b91c1c;
 }
+
+.card {
+  margin-top: 24px;
+  padding: 20px;
+  background: #fff;
+  border: 1px solid #d9e2ec;
+  border-radius: 8px;
+}
+
+.card h2 {
+  margin-top: 0;
+  font-size: 1.2rem;
+}
+
+.search-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: flex-end;
+}
+
+.search-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.875rem;
+}
+
+.search-form input,
+.search-form select {
+  padding: 6px 8px;
+  font: inherit;
+  border: 1px solid #9aa5b1;
+  border-radius: 6px;
+}
+
+.room-list {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0;
+}
+
+.room-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-top: 1px solid #e4e7eb;
+}
+
+.success {
+  color: #15803d;
+}

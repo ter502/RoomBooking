@@ -1,3 +1,4 @@
+import RoomSearch from './components/RoomSearch'
 import { useEffect, useState } from 'react'
 import { fetchCurrentUser, login, logout } from './api/auth'
 import type { Me } from './types'
@@ -43,7 +44,7 @@ export default function App() {
             <button onClick={login}>使用公司帳號登入</button>
           </section>
         )}
-        {auth.status === 'authenticated' && <p>歡迎，{auth.user.displayName}！</p>}
+         {auth.status === 'authenticated' && <RoomSearch />}
         {auth.status === 'error' && <p className="error">發生錯誤：{auth.message}</p>}
       </main>
     </div>
